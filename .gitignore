@@ -1,0 +1,15 @@
+# Compiled output (rebuilt by run.bat / test.bat)
+out/
+sources.txt
+
+# Runtime data and generated files (recreated on first launch)
+data/airline.dat
+exports/
+
+# IDE and OS clutter
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+desktop.ini
+.DS_Store
